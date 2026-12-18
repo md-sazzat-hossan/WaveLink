@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">WaveLink</string>
+    <string name="tab_radar">Radar</string>
+    <string name="tab_walkie">Walkie</string>
+    <string name="tab_chats">Chats</string>
+    <string name="status_hotspot_ready">Hotspot Zone Active</string>
+    <string name="status_wifi_ready">Wi-Fi Zone Connected</string>
+    <string name="status_no_network">No Wi-Fi or Hotspot</string>
+    <string name="zero_data_badge">0 MB Data • Offline P2P</string>
+    <string name="ptt_hold_to_talk">HOLD TO TALK</string>
+    <string name="ptt_transmitting">TRANSMITTING</string>
+    <string name="ptt_receiving">INCOMING VOICE</string>
+    <string name="ptt_listening">CHANNEL OPEN</string>
+    <string name="connect_by_ip">Connect IP</string>
+    <string name="hotspot_guide_title">How to Connect Without Internet</string>
+    <string name="zone_room_name">Zone Broadcast</string>
+    <string name="zone_room_subtitle">Group chat for everyone on this Wi-Fi or Hotspot</string>
+    <string name="call_service_channel_name">WaveLink Live Audio</string>
+</resources>

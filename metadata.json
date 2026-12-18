@@ -1,0 +1,6 @@
+{
+  "name": "WaveLink",
+  "description": "Offline Wi-Fi and Hotspot walkie-talkie, voice calling, and Messenger-style local chat with zero internet or mobile data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
